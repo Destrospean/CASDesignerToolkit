@@ -97,7 +97,7 @@ namespace Destrospean.DestrospeanCASPEditor
                     {
                         if (args.ResponseId == ResponseType.Ok)
                         {
-                            SetInstallDirectory(game, entries[folderChooserComboBox.Active] ?? "");
+                            SetInstallDirectory(game, folderChooserComboBox.Entry.Text ?? "");
                         }
                     };
             }
